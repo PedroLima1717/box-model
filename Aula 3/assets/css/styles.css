@@ -1,0 +1,59 @@
+img {
+    width: auto;
+    height: 200px; 
+    border-radius: 10px;
+    
+}
+.Botao {
+    margin: 10px;
+    margin-top: 0px;
+    background-color: rgb(30, 109, 212);
+}
+.headset {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 20px;
+    margin: 80px;
+    border: solid black 5px;
+    width: 350px;
+    margin-left: 40%
+}
+.luminaria {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 20px;
+    margin: 80px;
+    border: solid black 5px;
+    width: 350px;
+    margin-left: 40%;
+}
+.placadevideo {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 20px;
+    margin: 80px;
+    border: solid black 5px;
+    width: 350px;
+    margin-left: 40%;
+}
+.placamae {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 20px;
+    margin: 80px;
+    border: solid black 5px;
+    width: 350px;
+    margin-left: 40%;
+}
+.umificador {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 20px;
+    margin: 80px;
+    border: solid black 5px;
+    width: 350px;
+    margin-left: 40%;
+}
+body{
+    background-color: black;
+}
